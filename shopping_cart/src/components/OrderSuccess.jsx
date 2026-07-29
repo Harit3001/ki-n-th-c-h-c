@@ -1,11 +1,13 @@
 export default function OrderSuccess({ order, onContinue }) {
   return (
     <div className="order-success">
-      <h1>🎉 Đặt hàng thành công!</h1>
+      <div className="success-icon">🎉</div>
 
-      <h2>Mã đơn hàng: {order.id}</h2>
+      <h1>Đặt hàng thành công!</h1>
 
-      <h3>Tổng tiền: ${order.total}</h3>
+      <p>Mã đơn hàng: #{order.id}</p>
+
+      <h3>Tổng tiền: ${order.total.toFixed(2)}</h3>
 
       <p>Cảm ơn bạn đã mua hàng.</p>
 

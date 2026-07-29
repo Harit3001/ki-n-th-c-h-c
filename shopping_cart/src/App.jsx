@@ -140,14 +140,18 @@ function App() {
       )}
 
       {order && (
-        <OrderSuccess
-          order={order}
-          onContinue={() => {
-            setOrder(null);
-            setShowCart(false);
-            setShowCheckout(false);
-          }}
-        />
+        <div className="success-overlay">
+          <div className="success-modal">
+            <OrderSuccess
+              order={order}
+              onContinue={() => {
+                setOrder(null);
+                setShowCart(false);
+                setShowCheckout(false);
+              }}
+            />
+          </div>
+        </div>
       )}
 
       {showModal && (
